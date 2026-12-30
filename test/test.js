@@ -5,7 +5,7 @@ const words = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/words.jso
 a.equal(jamo('값진'), 'ㄱㅏㅂㅅㅈㅣㄴ');
 a.deepEqual(check('가방').twice, ['ㅏ']);
 a.deepEqual(check('개').other, ['ㅐ']);
-for (const s of ['향수 교류 코트 저편 받침', '얇다 휴지 코트 표면 추석', '차량 휴식 코드 투표 면접']) {
+for (const s of ['향수 교류 코트 저편 받침', '얇다 휴지 코트 표면 추석', '차량 휴식 코드 투표 면접', '커튼 춤, 향 표류. 벽지도 사.']) {
   const r = check(s); a.equal(r.used, FULL); a.equal(r.twice.length + r.other.length, 0);
 }
 const t = Date.now(), S = solver(words);
