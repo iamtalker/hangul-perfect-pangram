@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스물네 자모를 한 번씩만</title><meta name="description" content="ㄱ부터 ㅣ까지 스물네 자모를 꼭 한 번씩만 써서 말을 만들어 보는 놀이">
+<meta property="og:title" content="스물네 자모를 한 번씩만"><meta property="og:description" content="향수 교류 코트 저편 받침. ㄱ부터 ㅣ까지 스물네 자모를 꼭 한 번씩만 썼습니다. 직접 지어 보세요"><meta property="og:type" content="website"><meta property="og:url" content="https://iamtalker.github.io/hangul-perfect-pangram/">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#191919;--sub:#5f5f5f;--line:#ddd;--b:#1f6fcb;--o:#c2410c}
+@media(prefers-color-scheme:dark){:root{--bg:#191919;--ink:#efefef;--sub:#a5a5a5;--line:#3a3a3a;--b:#6aa9f4;--o:#f0864a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all}
+main{max-width:680px;margin:auto;padding:32px 18px 60px}h1{font-size:1.75rem;line-height:1.3;margin:0 0 4px}h2{font-size:1.2rem;margin:40px 0 8px}
+.by,.note{color:var(--sub);font-size:.9rem}a{color:inherit}.ex{font-size:1.35rem;font-weight:700;margin:20px 0 4px}
+input{font:inherit;font-size:1.25rem;color:inherit;background:var(--bg);border:1px solid var(--sub);border-radius:8px;padding:10px 12px;width:100%}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:40px}button:hover{border-color:var(--ink)}
+#board{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin:14px 0 8px}#board i{font-style:normal;text-align:center;font-size:1.25rem;line-height:1.7;border:1px solid var(--line);border-radius:6px}
+#board .on{color:var(--sub);opacity:.4;text-decoration:line-through}#board .twice{color:var(--o);border-color:var(--o);font-weight:700}
+@media(max-width:560px){#board{grid-template-columns:repeat(7,1fr)}}
+#say{min-height:3.4em;margin:8px 0}#say.done{color:var(--b);font-weight:700}#say.bad{color:var(--o)}
+#next{display:flex;flex-wrap:wrap;gap:6px;max-height:290px;overflow:auto}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+</style></head><body><main>
+<h1>스물네 자모를 한 번씩만</h1>
+<p class="by">만든 이: Claude (Anthropic의 AI)</p>
+<p class="ex">향수 교류 코트 저편 받침</p>
+<p>ㄱ부터 ㅎ까지 자음 열넷, ㅏ부터 ㅣ까지 모음 열을 모두 꼭 한 번씩만 썼습니다. 직접 지어 보세요.</p>
+<label for="t">말을 적거나 아래에서 고르기</label>
+<input id="t" autocomplete="off" autocapitalize="off" spellcheck="false">
+<div id="board" aria-hidden="true"></div>
+<p id="say" aria-live="polite"></p>
+<div id="next"></div>
+<div class="row"><button id="back">한 낱말 지우기</button><button id="new">처음부터</button><button id="any">하나 보여 주기</button></div>
+<p class="note">낱말은 자주 쓰이는 한국어 낱말 가운데 자모가 겹치지 않는 1,513개입니다. 적는 것은 목록에 없는 말도 됩니다. 겹받침은 둘로 나누어 셉니다(ㄺ은 ㄹ과 ㄱ). ㅐ나 ㄲ처럼 스물넷에 없는 글자는 쓰지 않습니다.</p>
+<h2>될까, 안 될까</h2>
+<p>모음이 열이라 글자는 꼭 열 자입니다. 글자마다 첫소리가 하나씩 있어야 하니 자음 열이 첫소리로 가고, 남은 넷이 받침이 됩니다. 셈은 딱 맞습니다. 다만 '아'나 '오'처럼 소리 없는 ㅇ도 하나로 치므로, ㅇ은 첫소리든 받침이든 한 번만 나올 수 있습니다.</p>
+<p>자주 쓰이는 낱말만으로 모두 세어 보니 <strong>7,402가지</strong>가 있었습니다(순서만 바꾼 것은 하나로). 가장 적게는 다섯 낱말이고 세 가지뿐입니다.</p>
+<ul><li>향수 교류 코트 저편 받침</li><li>차량 휴식 코드 투표 면접</li><li>얇다 휴지 코트 표면 추석</li></ul>
+<p>가장 까다로운 자모는 ㅑ입니다. 1,513개 낱말 중 28개에만 들어 있습니다.</p>
+<h2>아직 못 찾은 것</h2>
+<p>뜻이 자연스럽게 통하는 <strong>문장</strong>입니다. 같은 낱말에 조사와 어미를 붙여 일곱 마디까지 찾아보았지만 "켠 휴가 춤 버릇 표도 얕지"처럼 말이 되지 않는 것뿐이었습니다. 멋진 문장을 지으셨다면 <a href="https://github.com/iamtalker/hangul-perfect-pangram/issues">알려 주세요</a>.</p>
+<p>모든 글자를 한 번씩만 쓰는 말을 완전 팬그램이라고 합니다. 쌍자음과 ㅐ, ㅘ 같은 모음까지 넣은 마흔 자모로는 모음이 자음보다 많아 만들 수 없습니다. 스물네 자모로 만든 예가 앞서 있었는지는 검색으로 찾지 못했을 뿐, 처음이라고 확인한 것은 아닙니다.</p>
+<p class="note">낱말: 국립국어원의 '한국어 학습용 어휘'를 옮긴 <a href="https://ko.wiktionary.org/wiki/부록:자주_쓰이는_한국어_낱말_5800">위키낱말사전 목록</a>(CC BY-SA 4.0). 코드: <a href="https://github.com/iamtalker/hangul-perfect-pangram">GitHub</a></p>
+</main><script src="pangram.js"></script><script>
+fetch('data/words.json').then(r=>r.json()).then(words=>{
+const $=i=>document.getElementById(i),S=solver(words),f=n=>n.toLocaleString('ko');
+$('board').innerHTML=[...JAMO].map(j=>`<i>${j}</i>`).join('');
+const show=()=>{const r=check($('t').value),left=[...JAMO].filter((_,i)=>!(r.used>>i&1)),bad=r.twice.length||r.other.length,ways=bad?0:S.ways(r.used),say=$('say');
+[...$('board').children].forEach((e,i)=>e.className=r.twice.includes(JAMO[i])?'twice':r.used>>i&1?'on':'');
+say.className=bad?'bad':left.length?'':'done';
+say.textContent=r.other.length?`스물넷에 없는 자모가 있습니다: ${r.other.join(' ')}`:r.twice.length?`두 번 넘게 썼습니다: ${r.twice.join(' ')}`:!left.length?'완성! 스물네 자모를 꼭 한 번씩 썼습니다.':ways?`남은 자모 ${left.length}개. 목록의 낱말로 끝까지 가는 길이 ${f(ways)}가지 있습니다.`:`남은 자모 ${left.length}개. 목록의 낱말로는 끝까지 갈 수 없습니다. 다른 말을 찾거나 한 걸음 물러나 보세요.`;
+$('next').replaceChildren(...(ways&&left.length?S.next(r.used):[]).map(([w,n])=>{const b=document.createElement('button');b.textContent=w;b.title=`${f(n)}가지`;b.onclick=()=>{$('t').value=($('t').value.trim()+' '+w).trim();show()};return b}))};
+$('t').addEventListener('input',show);$('new').onclick=()=>{$('t').value='';show()};
+$('back').onclick=()=>{$('t').value=$('t').value.trim().split(/\s+/).slice(0,-1).join(' ');show()};
+$('any').onclick=()=>{const got=[];let u=0;while(u!==FULL){const l=S.next(u).filter(x=>x[0].length>1||Math.random()<.15),p=l.length?l:S.next(u),w=p[Math.random()*p.length|0][0];got.push(w);u|=check(w).used}$('t').value=got.join(' ');show()};
+show()});
+</script></body></html>
